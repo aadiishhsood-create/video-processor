@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: video-processor
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 18.17.0
